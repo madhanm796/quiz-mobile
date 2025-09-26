@@ -1,15 +1,13 @@
-import { Text, View } from "react-native";
+import { Redirect } from "expo-router";
+import { useAppContext } from "./context/ContextProvider";
 
 export default function Index() {
+
+  const {user} = useAppContext();
+
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
-    </View>
+    user && user?.loggedIn ? <Redirect href={'/(auth)/'}></Redirect> 
+    : <Redirect href={'/(auth)/login'}></Redirect>
   );
+
 }
