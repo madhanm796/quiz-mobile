@@ -1,28 +1,28 @@
-import {View, Text} from 'react-native';
+import { Pressable, Text } from 'react-native';
 
-function ButtonWithText (props) {
+function ButtonWithText(props) {
 
     const styles = {
         container: {
-            height:58,
-            backgroundColor:'royalblue',
+            height: 58,
+            backgroundColor: 'black',
             // flex:1,
             justifyContent: 'center',
             alignItems: 'center',
-            padding:16,
+            padding: 16,
             borderRadius: 12,
         },
         text: {
-            fontSize:16,
+            fontSize: 16,
             fontWeight: 500,
             color: 'white',
         }
     }
 
     return (
-        <View style={styles.container}>
+        <Pressable style={styles.container}>
             <Text style={styles.text}>{props.text}</Text>
-        </View>
+        </Pressable >
     )
 
 }

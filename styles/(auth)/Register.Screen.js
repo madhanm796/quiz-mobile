@@ -4,37 +4,60 @@ import globStyles from '../glob';
 
 const styles = {
     container: {
-        backgroundColor:'white',
         flex:1,
         justifyContent:'center',
-        alignItems:'center',
+        alignItems: 'center',
+    },
+    
+    foregroundContainer: {
+        backgroundColor: '#00000020',
+        flex:1, 
         paddingHorizontal: 16,
+        justifyContent: 'center',
+        
+    },
+
+    headingContainer: {
+        alignSelf: 'left',
+    },
+
+    heading: {
+        // fontFamily: 'poppins',
+        fontSize:36,
+        fontWeight:500,
+        // textTransform:'capitalize',
+        alignSelf:'left',
+        color: 'white'
     },
 
     logo: {
-        width:64,
-        height:64,
+        width:72,
+        height:72,
         marginVertical:12,
     },
 
     subheading: {
-        fontSize:16,
+        fontSize:24,
+        textWrap: 'wrap',
         fontWeight: 500,
-        textAlign:'center',
+        // textAlign:'center',
         marginVertical: 12,
+        alignSelf: 'left',
+        color: '#FFFFFF',
     },
 
     form: {
         width: Dimensions.get('screen').width - 32,
-        height: Dimensions.get('screen').height * 0.6,
-        backgroundColor: '#ffffff13',
+        height: Dimensions.get('screen').height * 0.45,
         marginVertical: 16,
     },
     ...globStyles,
 
     alternate: {
+        color: 'white',
         fontSize:15,
         fontWegiht: 400,
+        textAlign:'center',
     },
 
     link: {
