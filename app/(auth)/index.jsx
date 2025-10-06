@@ -22,8 +22,8 @@ function RegisterScreen() {
                     <StatusBar style="dark" backgroundColor="tranparent"></StatusBar>
                     <Image style={styles.logo} source={appLogo}></Image>
                     <View style={styles.headingContainer}>
-                        <Text style={styles.heading}>Your journey </Text>
-                        <Text style={styles.heading}>starts here</Text>
+                        <Text style={styles.heading}>Your journey starts here</Text>
+                        {/* <Text style={styles.heading}>starts here</Text> */}
                     </View>
                     <Text style={styles.subheading}>It's fast, free, and we'll never share your data.</Text>
 
@@ -32,7 +32,7 @@ function RegisterScreen() {
                         <TextInput style={styles.inputField} placeholder={'Last Name'}  placeholderTextColor={'#ffffff90'} cursorColor={'white'}></TextInput>
                         <TextInput style={styles.inputField} placeholder={'Email Address'}  placeholderTextColor={'#ffffff90'} cursorColor={'white'}></TextInput>
 
-                        <Spacer></Spacer>
+                        <Spacer size={16}></Spacer>
 
                         <ButtonWithText text={'Create account'}></ButtonWithText>
                     </View>

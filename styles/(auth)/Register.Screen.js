@@ -23,7 +23,7 @@ const styles = {
 
     heading: {
         // fontFamily: 'poppins',
-        fontSize:36,
+        fontSize:38,
         fontWeight:500,
         // textTransform:'capitalize',
         alignSelf:'left',

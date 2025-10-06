@@ -1,10 +1,10 @@
 
 import { View } from 'react-native';
 
-function Spacer () {
+function Spacer ({size}) {
 
     return <View style={{
-        marginVertical: 16,
+        marginVertical: size,
     }}>
 
     </View>

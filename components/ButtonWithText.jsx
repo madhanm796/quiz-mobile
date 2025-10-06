@@ -20,7 +20,7 @@ function ButtonWithText(props) {
     }
 
     return (
-        <Pressable style={styles.container}>
+        <Pressable style={styles.container} onPress={props.onPress}>
             <Text style={styles.text}>{props.text}</Text>
         </Pressable >
     )

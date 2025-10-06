@@ -6,7 +6,7 @@ export default function Index() {
   const {user} = useAppContext();
 
   return (
-    user && user?.loggedIn ? <Redirect href={'/(auth)/'}></Redirect> 
+    user && user?.loggedIn ? <Redirect href={'/(quiz)/quiz'}></Redirect> 
     : <Redirect href={'/(auth)/login'}></Redirect>
   );
 

@@ -1,0 +1,171 @@
+[
+    {
+        "quizId": "CS101-DSA",
+        "title": "Data Structures & Algorithms",
+        "description": "fundamental data structures and algorithms.",
+        "category": "Computer Science",
+        "tags": [
+            "dsa",
+            "algorithms",
+            "data structures",
+            "big o",
+            "sorting"
+        ],
+        "difficulty": "Medium",
+        "coverImageUrl": "https://example.com/images/dsa_banner.png",
+        "author": "Prof. Ada Lovelace",
+        "createdAt": "2025-09-27T10:00:00Z",
+        "durationInMinutes": 15,
+        "questions": [
+            {
+                "questionId": "DSA001",
+                "questionText": "What is the worst-case time complexity of a binary search algorithm?",
+                "questionType": "MultipleChoice",
+                "imageUrl": null,
+                "points": 10,
+                "options": [
+                    {
+                        "optionId": "A",
+                        "optionText": "O(n)"
+                    },
+                    {
+                        "optionId": "B",
+                        "optionText": "O(log n)"
+                    },
+                    {
+                        "optionId": "C",
+                        "optionText": "O(n^2)"
+                    },
+                    {
+                        "optionId": "D",
+                        "optionText": "O(1)"
+                    }
+                ],
+                "correctAnswerId": "B",
+                "explanation": "Binary search works on sorted arrays and divides the search interval in half at each step, resulting in a logarithmic time complexity."
+            },
+            {
+                "questionId": "DSA002",
+                "questionText": "Which of the following are considered linear data structures?",
+                "questionType": "MultipleAnswer",
+                "imageUrl": null,
+                "points": 15,
+                "options": [
+                    {
+                        "optionId": "A",
+                        "optionText": "Array"
+                    },
+                    {
+                        "optionId": "B",
+                        "optionText": "Tree"
+                    },
+                    {
+                        "optionId": "C",
+                        "optionText": "Stack"
+                    },
+                    {
+                        "optionId": "D",
+                        "optionText": "Graph"
+                    }
+                ],
+                "correctAnswerIds": [
+                    "A",
+                    "C"
+                ],
+                "explanation": "Arrays and Stacks store data elements in a sequential, linear order. Trees and Graphs are non-linear data structures."
+            },
+            {
+                "questionId": "DSA003",
+                "questionText": "A 'queue' data structure operates on a Last-In, First-Out (LIFO) principle.",
+                "questionType": "TrueFalse",
+                "imageUrl": null,
+                "points": 10,
+                "options": [
+                    {
+                        "optionId": "A",
+                        "optionText": "True"
+                    },
+                    {
+                        "optionId": "B",
+                        "optionText": "False"
+                    }
+                ],
+                "correctAnswerId": "B",
+                "explanation": "A queue operates on a First-In, First-Out (FIFO) principle. A stack uses the LIFO principle."
+            }
+        ]
+    },
+    {
+        "quizId": "CS102-NET",
+        "title": "Networking Fundamentals",
+        "description": "basics of networking models and protocols.",
+        "category": "Computer Science",
+        "tags": [
+            "networking",
+            "osi model",
+            "tcp/ip",
+            "protocols"
+        ],
+        "difficulty": "Easy",
+        "coverImageUrl": "https://example.com/images/networking_banner.png",
+        "author": "Vint Cerf",
+        "createdAt": "2025-09-26T12:30:00Z",
+        "durationInMinutes": 10,
+        "questions": [
+            {
+                "questionId": "NET001",
+                "questionText": "In the OSI model, which layer is responsible for routing packets between networks?",
+                "questionType": "MultipleChoice",
+                "imageUrl": "https://example.com/images/osi_model.png",
+                "points": 10,
+                "options": [
+                    {
+                        "optionId": "A",
+                        "optionText": "Layer 2 (Data Link)"
+                    },
+                    {
+                        "optionId": "B",
+                        "optionText": "Layer 7 (Application)"
+                    },
+                    {
+                        "optionId": "C",
+                        "optionText": "Layer 3 (Network)"
+                    },
+                    {
+                        "optionId": "D",
+                        "optionText": "Layer 4 (Transport)"
+                    }
+                ],
+                "correctAnswerId": "C",
+                "explanation": "The Network Layer (Layer 3) is responsible for logical addressing and determining the best path for data packets to travel from source to destination."
+            },
+            {
+                "questionId": "NET002",
+                "questionText": "What is the primary purpose of a DNS (Domain Name System)?",
+                "questionType": "MultipleChoice",
+                "imageUrl": null,
+                "points": 10,
+                "options": [
+                    {
+                        "optionId": "A",
+                        "optionText": "To assign dynamic IP addresses to devices"
+                    },
+                    {
+                        "optionId": "B",
+                        "optionText": "To encrypt network traffic"
+                    },
+                    {
+                        "optionId": "C",
+                        "optionText": "To translate human-readable domain names into IP addresses"
+                    },
+                    {
+                        "optionId": "D",
+                        "optionText": "To store and deliver website content"
+                    }
+                ],
+                "correctAnswerId": "C",
+                "explanation": "DNS acts as the phonebook of the Internet, translating domain names like 'google.com' into numerical IP addresses that computers use to communicate."
+            }
+        ]
+    }
+]

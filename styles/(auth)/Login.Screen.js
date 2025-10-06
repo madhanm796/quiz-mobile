@@ -22,7 +22,7 @@ const styles = {
 
     heading: {
         // fontFamily: 'poppins',
-        fontSize:36,
+        fontSize:38,
         fontWeight:500,
         // textTransform:'capitalize',
         alignSelf:'left',
@@ -51,6 +51,13 @@ const styles = {
         marginVertical: 16,
     },
     ...globStyles,
+
+    forgotPassword: {
+        textAlign:'right',
+        marginTop: 16,
+        color: 'royalblue',
+        fontWeight: 600,
+    },
 
     alternate: {
         color: 'white',
